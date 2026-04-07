@@ -1,0 +1,12 @@
+{
+  "name": "Offline Task Planner",
+  "short_name": "Tasks",
+  "description": "Offline-first PWA task manager with IndexedDB sync",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#6366f1",
+  "background_color": "#f1f5f9",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}
